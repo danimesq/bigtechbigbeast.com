@@ -62,11 +62,11 @@ destination_for() {
     woff|woff2|ttf|otf|eot)
       printf '%s/fonts/%s' "$ROOT" "$filename"
       ;;
-    css|js|mjs|map|json|xml|pdf|txt|wasm)
-      printf '%s/assets/%s' "$ROOT" "$filename"
+    png|jpg|jpeg|gif|svg|webp|avif|bmp|ico|tif|tiff)
+      printf '%s/img/%s' "$ROOT" "$filename"
       ;;
     *)
-      printf '%s/img/%s' "$ROOT" "$filename"
+      printf '%s/assets/%s' "$ROOT" "$filename"
       ;;
   esac
 }
