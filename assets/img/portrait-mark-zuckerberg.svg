@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="t d">
+<title id="t">Editorial caricature of Mark Zuckerberg</title><desc id="d">A satirical, monochrome comic-book portrait with a close-cropped head, severe eyes, a high-collared hoodie and a looping platform-shaped halo.</desc>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#171512" opacity=".38"/></pattern><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V10" stroke="#171512" stroke-width="3" opacity=".3"/></pattern></defs>
+<rect width="720" height="900" fill="#c9bba8"/><path d="M0 0H720V900H0Z" fill="url(#dots)"/>
+<g fill="none" stroke="#171512" stroke-width="18" opacity=".85"><path d="M92 250C-5 130 122 40 248 120c91 58 141 74 216 12 124-103 253-11 164 116"/><path d="M108 294C28 210 116 120 222 170c78 37 153 49 226-9 92-73 177-28 148 59"/></g>
+<path d="M105 900Q130 690 230 644L490 644Q592 695 620 900Z" fill="#171512" stroke="#eee8dc" stroke-width="12"/>
+<path d="M240 665L360 790 480 665 530 900H190Z" fill="#c93627" stroke="#171512" stroke-width="12"/>
+<path d="M255 210Q360 140 466 212L493 415Q480 560 360 600Q240 560 227 415Z" fill="#d9d0c1" stroke="#171512" stroke-width="14"/>
+<path d="M238 275Q245 158 356 150Q465 157 482 274L451 244Q358 207 266 254Z" fill="#171512"/>
+<path d="M270 352Q315 320 346 351M374 351Q410 318 450 350" fill="none" stroke="#171512" stroke-width="18" stroke-linecap="round"/>
+<path d="M276 376Q310 394 342 374M378 374Q410 394 444 373" fill="none" stroke="#c93627" stroke-width="9" stroke-linecap="round"/>
+<path d="M359 374L344 450 371 457" fill="none" stroke="#171512" stroke-width="12" stroke-linecap="round"/>
+<path d="M309 505Q360 520 412 502" fill="none" stroke="#171512" stroke-width="13" stroke-linecap="round"/>
+<path d="M227 414Q204 402 207 453Q213 500 245 497M493 414Q516 402 513 453Q507 500 475 497" fill="#d9d0c1" stroke="#171512" stroke-width="12"/>
+<path d="M95 710L190 625 246 681 360 760 476 681 530 625 625 710" fill="none" stroke="#eee8dc" stroke-width="10"/>
+<path d="M0 760H720M0 780H720M0 800H720" stroke="#171512" stroke-width="4" opacity=".22"/>
+<g fill="#171512"><circle cx="90" cy="130" r="9"/><circle cx="620" cy="170" r="9"/><circle cx="580" cy="690" r="7"/></g>
+<text x="34" y="62" fill="#171512" font-family="monospace" font-size="20" letter-spacing="4">FIG. 01 / META</text><text x="38" y="850" fill="#eee8dc" font-family="Impact,sans-serif" font-size="46" letter-spacing="2">THE PLATFORM KING</text>
+</svg>
