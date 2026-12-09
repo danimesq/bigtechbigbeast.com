@@ -24,3 +24,6 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 - **Italcable landing, Praia do Leme, Rio de Janeiro (1926):** uncredited historical photograph published in the Italcable album; public domain. [File record](https://commons.wikimedia.org/wiki/File:Aterramento_do_cabo_submarino_da_Italcable_na_Praia_do_Leme,_Rio_de_Janeiro_(%C3%A1lbum_de_1926).png).
 
 **Origin sidecars:** each remote image used by the site has a matching `.weborigin` sidecar named after the source image file (including its extension); the sidecar body contains only the exact source URL.
+
+- **Vivian Jenna Wilson:** Desigual Fall/Winter 2026 *Born to Disobey* campaign photograph, reproduced by Vogue México. [Campaign coverage and image](https://www.vogue.mx/articulo/desigual-y-vivian-jenna-wilson-confirman-la-libertad-como-tendencia-otono-2026).
+- **Tamas Kocsis:** public GitHub avatar for the ZeroNet developer account [shortcutme](https://github.com/shortcutme). The project and founder identification are independently documented by DWeb Camp and Tarnkappe.
