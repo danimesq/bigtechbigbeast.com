@@ -11,21 +11,28 @@ This directory is the editorial source register for Big Tech, Big Beast.
 5. Give the subject a fair opportunity to respond where practical; link to the response.
 6. Preserve corrections in the public record. Do not silently rewrite a material factual error.
 
-## Suggested source register
+## Current primary-source register
 
-For each dossier, maintain a table with:
+| Dossier | Primary record | What it supports | Status / caution |
+| --- | --- | --- | --- |
+| Dario Amodei / Anthropic | [Concord II, Third Amended Complaint, ECF 147, 4 Dec 2026](https://torrentfreak.com/images/concord-anthropic-tac.pdf) | Publishers' allegations and their account of discovery admissions concerning LibGen torrenting; paragraphs 85–102 are particularly relevant. | Party pleading, not a judgment. The five-million-books allegation is attributed to Benjamin Mann's June 2021 torrenting, not to Amodei personally. |
+| Dario Amodei / Anthropic | [Concord II, Order, ECF 141, 6 Nov 2026](https://torrentfreak.com/images/concord-anthropic-order.pdf) | Procedural ruling on motions to dismiss. | Read alongside the amended pleading; do not describe a dismissed claim as a finding of liability. |
+| Mark Zuckerberg / Meta | [Elsevier et al. v. Meta, Complaint, ECF 1, 5 May 2026](https://assets.alm.com/b3/f9/ef9a87fe4a93a486fdf1436bca87/elsevier-v-meta-complaint-5-5-26.pdf) | The publishers' claims against Meta and Zuckerberg concerning books, journal articles and Llama. | Complaint first filed in S.D.N.Y., No. 1:26-cv-03689; later transferred to N.D. Cal. as No. 3:26-cv-11415. Allegations are not findings. |
+| Aaron Swartz | [USA v. Swartz, Memorandum & Order, Document 122, 13 May 2013](https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_11-cr-10260/pdf/USCOURTS-mad-1_11-cr-10260-1.pdf) | Official court account of the case's procedural history and dismissal of charges after Swartz's death. | The prosecution ended before trial; the indictment's accusations were never adjudicated. |
+| Aaron Swartz | [Original indictment, Document 2, 14 July 2011](https://documents2.theblackvault.com/documents-5/fbifiles/Swartz_FOIA_Request2.PDF#page=12) | Text of the original indictment. | Mirrored copy, not the court-hosted original. Label it accordingly. |
 
-| Field | What to record |
-| --- | --- |
-| Claim | The precise factual proposition |
-| Status | Established / admitted / alleged / disputed / opinion |
-| Source | Direct URL to the primary document or report |
-| Date | Publication or filing date |
-| Context | Relevant excerpt, page or docket number |
-| Checked | Date the source was last verified |
+## Editorial status vocabulary
 
-## Important
+- **Established procedural fact:** a filing date, docket entry, court order or other fact confirmed by the record.
+- **Admission:** a statement a party formally admitted in discovery or in a pleading. Quote the exact wording and identify who made the admission.
+- **Allegation:** a claim made by a party that has not been established by a final judicial finding.
+- **Judicial finding:** a conclusion actually reached by a court, with the relevant order or opinion linked.
+- **Commentary / metaphor:** editorial interpretation, clearly separated from factual reporting.
 
-A complaint contains allegations, not findings. A discovery response may establish what a party admitted or denied, but does not automatically establish every legal element of liability. A settlement is not necessarily an admission of wrongdoing. Use careful language and explain procedural posture.
+A complaint contains allegations, not findings. A discovery response may establish what a party admitted or denied, but does not automatically establish every legal element of liability. A settlement is not necessarily an admission of wrongdoing.
 
-This project uses satirical comic-book imagery to criticize concentrated power. Satire must never be used to fabricate evidence, imply a criminal conviction that does not exist, or blur a person’s memorial with a villain profile.
+## Visual policy
+
+This project uses original satirical comic-book illustrations to criticize concentrated power. Each public-figure portrait is an editorial caricature, not a documentary photograph. Satire must never fabricate evidence, imply a criminal conviction that does not exist, or blur a person's memorial with a villain profile.
+
+The sea-Beast motif is literary metaphor inspired by Revelation's imagery and the physical reality of submarine Internet cables. It is not a statement of religious belief, prophecy, or supernatural fact.
