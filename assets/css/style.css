@@ -30,12 +30,14 @@
 .counterforce .dossier{border-color:#8a9784}
 .counterforce .text-link{color:#40523e}
 .counterforce .portrait{border-color:#52634f}
-.portrait-stack{position:relative;isolation:isolate;background-color:#a99f91;background-image:var(--photo);background-size:cover;background-position:center 28%;filter:grayscale(1);overflow:hidden}
+.portrait-stack{position:relative;isolation:isolate;background-color:#a99f91;background-image:none;filter:grayscale(1);overflow:hidden}
 .portrait-stack:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#17151208,#17151270);z-index:0}
-.portrait-stack .portrait-ink{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;mix-blend-mode:multiply;z-index:1;filter:grayscale(1) contrast(1.12)}
-.portrait-stack .portrait-label{z-index:2;background:#171512;color:#eee8dc;padding:5px 7px;position:absolute;left:8px;bottom:8px;font-size:8px}
+.portrait-stack .portrait-ink{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9;mix-blend-mode:multiply;z-index:0;filter:grayscale(1) contrast(1.12)}
+.portrait-stack .portrait-photo{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;opacity:.42;mix-blend-mode:multiply;z-index:1;filter:grayscale(1) contrast(1.05)}
+.portrait-stack .portrait-label{z-index:3;background:#171512;color:#eee8dc;padding:5px 7px;position:absolute;left:8px;bottom:8px;font-size:8px}
 .profile-portrait.portrait-stack{height:auto;aspect-ratio:4/5;margin:0 0 10px;border:1px solid var(--ink)}
-.profile-portrait.portrait-stack .portrait-ink{opacity:.58}
+.profile-portrait.portrait-stack .portrait-ink{opacity:.9}
+.profile-portrait.portrait-stack .portrait-photo{opacity:.42}
 .photo-credit{font:8px/1.65 var(--mono);color:var(--muted);margin:0 0 16px}
 .photo-credit a{color:var(--ink)}
 .counterforce .status-memorial{background:#52634f;color:#fff}
@@ -44,4 +46,5 @@
 
 /* The inauguration clip is landscape: keep the whole gesture in frame. */
 .profile-portrait.portrait-musk{aspect-ratio:16/9}
-.profile-portrait.portrait-musk .portrait-ink{object-fit:contain;opacity:.5}
+.profile-portrait.portrait-musk .portrait-ink{object-fit:contain;opacity:.9}
+.portrait-stack.portrait-musk .portrait-photo{object-fit:contain;opacity:.55}
