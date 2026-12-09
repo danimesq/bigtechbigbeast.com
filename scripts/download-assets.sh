@@ -56,7 +56,7 @@ failed=0
 destination_for() {
   local filename="$1"
   local extension="${filename##*.}"
-  extension="${extension,,}"
+  extension="$(printf '%s' "$extension" | tr '[:upper:]' '[:lower:]')"
 
   case "$extension" in
     woff|woff2|ttf|otf|eot)
