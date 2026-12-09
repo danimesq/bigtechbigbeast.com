@@ -15,3 +15,10 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 - **Orkut Büyükkökten:** Wagner Tamanaha, CC BY-SA 2.0. [File record](https://commons.wikimedia.org/wiki/File:Orkut_B%C3%BCy%C3%BCkk%C3%B6kten.png).
 - **Vitalik Buterin:** Romanpoet, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:VitalikButerinProfile.jpg).
 - **Satoshi Nakamoto:** no authenticated photograph is known. The underlying image is the conceptual artwork *Nakamoto (The Proof)* by Émilie Brout & Maxime Marion, not a photograph or depiction of an identified person. [Artwork and provenance](https://feralfile.com/exhibitions/a2p-2019/nakamoto-the-proof).
+
+- **Ilya Zhitomirskiy:** Zoarad / campuspartymexico, CC BY 2.0, via Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:Ilya_Zhitomirskiy.png).
+- **Paul Frazee:** public GitHub profile avatar. [Profile source](https://github.com/pfrazee).
+- **Jay Graber:** Makeworldpedia, CC BY-SA 4.0, via Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:Jay_Graber_2024_(cropped).jpg).
+- **Satoshi Nakamoto statue:** Fekist, CC BY-SA 4.0, photograph of the bronze-and-aluminium bust by Tamás Gilly and Réka Gergely at Graphisoft Park, Budapest. This is a public artwork representing the pseudonym, not an authenticated portrait. [File record](https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg).
+- **Beast from the Sea:** collective, Luther Bible (1534 edition), public domain. [File record](https://commons.wikimedia.org/wiki/File:Beast_from_the_sea,_Luther_Bible_(1534_edition).jpg).
+- **Italcable landing, Praia do Leme, Rio de Janeiro (1926):** uncredited historical photograph published in the Italcable album; public domain. [File record](https://commons.wikimedia.org/wiki/File:Aterramento_do_cabo_submarino_da_Italcable_na_Praia_do_Leme,_Rio_de_Janeiro_(%C3%A1lbum_de_1926).png).
