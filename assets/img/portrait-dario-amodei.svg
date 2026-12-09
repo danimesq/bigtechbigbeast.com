@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="t d">
+<title id="t">Editorial caricature of Dario Amodei</title><desc id="d">A satirical comic-book portrait with a long narrow face, unruly dark hair, angular collar and a crown of server cables and data streams.</desc>
+<defs><pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.8" fill="#171512" opacity=".42"/></pattern><pattern id="lines" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)"><path d="M0 0V9" stroke="#171512" stroke-width="2" opacity=".35"/></pattern></defs>
+<rect width="720" height="900" fill="#b9ad9d"/><rect width="720" height="900" fill="url(#dots)"/>
+<g fill="none" stroke="#171512" stroke-width="15"><path d="M112 250C42 132 168 60 216 130 247 21 371 25 383 115 470 16 568 102 520 184 655 190 629 310 544 319"/><path d="M108 210Q40 75 180 88M515 120Q650 52 620 240" stroke="#c93627"/></g>
+<path d="M125 900Q158 694 267 654L453 654Q560 698 595 900Z" fill="#25211d" stroke="#eee8dc" stroke-width="10"/>
+<path d="M253 666L360 810 468 666 510 900H210Z" fill="#d9d0c1" stroke="#171512" stroke-width="12"/>
+<path d="M270 220Q360 168 450 220L470 435Q458 575 360 616Q262 575 250 435Z" fill="#e0d7ca" stroke="#171512" stroke-width="13"/>
+<path d="M242 310Q205 170 318 133Q355 90 397 137Q492 132 480 304L453 260Q420 224 365 240Q310 235 264 285Z" fill="#171512"/>
+<path d="M278 370L345 352M376 352L444 370" stroke="#171512" stroke-width="15" stroke-linecap="round"/>
+<path d="M286 390L344 385M376 385L434 390" stroke="#c93627" stroke-width="7" stroke-linecap="round"/>
+<path d="M360 385L345 468 372 470" fill="none" stroke="#171512" stroke-width="11" stroke-linecap="round"/>
+<path d="M304 528Q360 545 416 525" fill="none" stroke="#171512" stroke-width="12" stroke-linecap="round"/>
+<path d="M249 420Q224 400 225 460Q233 506 260 510M471 420Q496 400 495 460Q487 506 460 510" fill="#e0d7ca" stroke="#171512" stroke-width="11"/>
+<g fill="none" stroke="#c93627" stroke-width="7"><path d="M55 570C130 490 135 420 175 365S220 275 205 220"/><path d="M665 570C590 490 585 420 545 365S500 275 515 220"/><path d="M40 625Q170 540 215 605M680 625Q550 540 505 605"/></g>
+<g fill="#171512"><rect x="70" y="610" width="65" height="34"/><rect x="585" y="610" width="65" height="34"/><circle cx="105" cy="627" r="5" fill="#c93627"/><circle cx="615" cy="627" r="5" fill="#c93627"/></g>
+<text x="34" y="62" fill="#171512" font-family="monospace" font-size="20" letter-spacing="4">FIG. 02 / ANTHROPIC</text><text x="38" y="850" fill="#eee8dc" font-family="Impact,sans-serif" font-size="46" letter-spacing="2">THE DATA ALCHEMIST</text>
+</svg>
