@@ -3,6 +3,7 @@
 All photographs are shown beneath original editorial SVG illustrations at reduced opacity. The SVGs are separate original artwork; the photographs remain credited to their photographers and licensors.
 
 - **Elon Musk, PayPal-era portrait (2000):** photograph of Elon Musk and Peter Thiel at PayPal headquarters, by Paul Sakuma / Associated Press; image reproduced by Business Insider. [Image source](https://www.businessinsider.com/companies-elon-musk-invests-in-2016-4). The inauguration gesture image remains in the front-page hero: Joint Congressional Committee on Inaugural Ceremonies, official video excerpt; Wikimedia Commons marks the file public domain in the United States. [File record](https://commons.wikimedia.org/wiki/File:Elon_Musk%27s_Salute_at_Donald_Trump%27s_Second_Inauguration.gif).
+- **Jensen Huang:** Peter Dasilva / European Commission, CC BY 4.0. [File record](https://commons.wikimedia.org/wiki/File:Jensen_Huang_(cropped)_(2024).jpg). The original editorial SVG is layered over the photograph.
 - **Mark Zuckerberg:** Jeff Sainlar / Meta, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025).jpg).
 - **Dario Amodei:** editorial portrait distributed by Toolmesh, showing Amodei adjusting his glasses. [Image source](https://www.toolmesh.ai/news/anthropic-ceo-dario-amodei-ai-societal-impact).
 - **Aaron Swartz:** Fred Benenson, CC BY 2.0. [File record](https://commons.wikimedia.org/wiki/File:Aaron_Swartz_profile.jpg).
