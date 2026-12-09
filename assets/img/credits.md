@@ -11,3 +11,7 @@ All photographs are shown beneath original editorial SVG illustrations at reduce
 - **Cory Doctorow:** Oz, CC BY-SA 2.0 Canada. [File record](https://commons.wikimedia.org/wiki/File:CoryDoctorow.png).
 
 The Elon Musk image shows a gesture that was publicly compared to a Nazi salute. The dossier explicitly records the competing interpretation and does not claim to establish intent.
+
+- **Orkut Büyükkökten:** Wagner Tamanaha, CC BY-SA 2.0. [File record](https://commons.wikimedia.org/wiki/File:Orkut_B%C3%BCy%C3%BCkk%C3%B6kten.png).
+- **Vitalik Buterin:** Romanpoet, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:VitalikButerinProfile.jpg).
+- **Satoshi Nakamoto:** no authenticated photograph is known. The underlying image is the conceptual artwork *Nakamoto (The Proof)* by Émilie Brout & Maxime Marion, not a photograph or depiction of an identified person. [Artwork and provenance](https://feralfile.com/exhibitions/a2p-2019/nakamoto-the-proof).
