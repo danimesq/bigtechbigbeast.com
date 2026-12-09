@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="t d">
+<title id="t">Memorial illustration of Aaron Swartz</title><desc id="d">A respectful, warm-toned comic-book portrait of Aaron Swartz with curly hair, glasses, a hoodie and an open book casting light.</desc>
+<defs><pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#171512" opacity=".24"/></pattern></defs>
+<rect width="720" height="900" fill="#d7cbbb"/><rect width="720" height="900" fill="url(#paper)"/>
+<circle cx="360" cy="390" r="270" fill="#eee8dc" opacity=".5"/><path d="M0 710Q170 640 360 710T720 710V900H0Z" fill="#6d7766" opacity=".55"/>
+<path d="M110 900Q145 690 255 650H465Q575 690 610 900Z" fill="#34312c" stroke="#171512" stroke-width="12"/>
+<path d="M250 670L360 765 470 670" fill="none" stroke="#eee8dc" stroke-width="10"/>
+<path d="M246 245Q360 170 474 245L470 450Q454 570 360 600Q266 570 250 450Z" fill="#e4dacc" stroke="#171512" stroke-width="12"/>
+<g fill="#171512"><circle cx="260" cy="220" r="52"/><circle cx="310" cy="174" r="48"/><circle cx="365" cy="164" r="52"/><circle cx="420" cy="185" r="50"/><circle cx="462" cy="236" r="46"/></g>
+<path d="M270 380Q310 355 344 380M376 380Q410 355 450 380" fill="none" stroke="#171512" stroke-width="12" stroke-linecap="round"/>
+<g fill="none" stroke="#171512" stroke-width="11"><rect x="263" y="355" width="94" height="66" rx="20"/><rect x="365" y="355" width="94" height="66" rx="20"/><path d="M357 382H365"/></g>
+<path d="M360 410L344 470 371 476" fill="none" stroke="#171512" stroke-width="10" stroke-linecap="round"/>
+<path d="M315 520Q360 540 405 520" fill="none" stroke="#171512" stroke-width="10" stroke-linecap="round"/>
+<path d="M185 770Q270 700 360 760Q450 700 535 770L520 860Q435 820 360 865Q285 820 200 860Z" fill="#eee8dc" stroke="#171512" stroke-width="10"/>
+<path d="M360 760V865M215 790Q285 770 340 800M380 800Q435 770 505 790" fill="none" stroke="#c93627" stroke-width="7"/>
+<path d="M90 650Q160 560 220 600M630 650Q560 560 500 600" fill="none" stroke="#6d7766" stroke-width="12" stroke-linecap="round"/>
+<g fill="#c93627"><path d="M104 180l18-40 18 40-18 40z"/><path d="M580 280l18-40 18 40-18 40z"/></g>
+<text x="34" y="62" fill="#171512" font-family="monospace" font-size="20" letter-spacing="4">FIG. 03 / COUNTER-RECORD</text><text x="38" y="850" fill="#171512" font-family="Impact,sans-serif" font-size="46" letter-spacing="2">KNOWLEDGE SHOULD BE OPEN</text>
+</svg>
