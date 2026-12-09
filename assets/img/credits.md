@@ -30,7 +30,7 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 - **Tamas Kocsis:** public GitHub avatar for the ZeroNet developer account [shortcutme](https://github.com/shortcutme). The project and founder identification are independently documented by DWeb Camp and Tarnkappe.
 
 - **Cédric Moreau:** public avatar from the Duniter contributor profile. [Contributor profile](https://duniter.fr/contributeurs/cgeek/).
-- **Stéphane Laborde:** photograph with Richard Stallman, Wikimedia Commons, CC BY-SA; used as an honourable mention on the Cédric Moreau profile. [File record](https://commons.wikimedia.org/wiki/File:Galuel_RMS_-_free_as_free_speech,_not_as_free_beer.png).
+- **Stéphane Laborde:** photograph with Richard Stallman, Wikimedia Commons, CC BY-SA; used as an honourable mention on the Cédric Moreau profile. [File record](https://commons.wikimedia.org/wiki/File:Gérard_Foucher_et_Stéphane_Laborde.jpg).
 - **Martin Köppelmann:** public GitHub profile avatar. [Profile](https://github.com/koeppelmann).
 - **Paul Boes:** public academic profile photograph from alphaXiv; used as an honourable mention on the Martin Köppelmann profile. [Profile](https://www.alphaxiv.org/@paul-boes).
 - **Friederike Ernst:** public profile avatar for @tw_tter; used as an honourable mention on the Martin Köppelmann profile. [Public profile](https://x.com/tw_tter).
