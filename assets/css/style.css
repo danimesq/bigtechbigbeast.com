@@ -41,3 +41,7 @@
 .counterforce .status-memorial{background:#52634f;color:#fff}
 @media(max-width:760px){.counterforce .dossier-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.counterforce .dossier-grid{grid-template-columns:1fr}}
+
+/* The inauguration clip is landscape: keep the whole gesture in frame. */
+.profile-portrait.portrait-musk{aspect-ratio:16/9}
+.profile-portrait.portrait-musk .portrait-ink{object-fit:contain;opacity:.5}
