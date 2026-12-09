@@ -26,6 +26,7 @@
 .counterforce{background:#e0e3d8;border-top:4px solid #6d7766}
 .counterforce .section-heading h2 span{color:#52634f}
 .counterforce .eyebrow{color:#52634f}
+.counterforce .dossier-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .counterforce .dossier{border-color:#8a9784}
 .counterforce .text-link{color:#40523e}
 .counterforce .portrait{border-color:#52634f}
