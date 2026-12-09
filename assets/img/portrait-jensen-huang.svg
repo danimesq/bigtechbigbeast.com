@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+<title id="title">Editorial caricature of Jensen Huang</title>
+<desc id="desc">A stylized comic-book portrait of Jensen Huang in a black leather jacket, framed by circuit traces and a semiconductor die. Original editorial illustration.</desc>
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.8" fill="#171512" opacity=".38"/></pattern></defs>
+<rect width="720" height="900" fill="#b9ad9d"/><rect width="720" height="900" fill="url(#dots)"/>
+<g fill="none" stroke="#171512" stroke-width="9"><rect x="65" y="120" width="590" height="590" rx="22"/><path d="M65 200H25M65 280H25M65 360H25M65 440H25M65 520H25M65 600H25M655 200H695M655 280H695M655 360H695M655 440H695M655 520H695M655 600H695" /></g>
+<g fill="none" stroke="#76b900" stroke-width="8"><path d="M110 160H200V230M610 160H520V230M110 660H200V590M610 660H520V590"/><path d="M360 78V150M360 680V760"/></g>
+<path d="M105 900Q130 700 250 660H470Q590 700 615 900Z" fill="#171512" stroke="#eee8dc" stroke-width="11"/>
+<path d="M260 670L360 815 460 670" fill="none" stroke="#76b900" stroke-width="12"/>
+<path d="M255 220Q360 170 465 220L475 445Q460 580 360 620Q260 580 245 445Z" fill="#d9c8b7" stroke="#171512" stroke-width="13"/>
+<path d="M238 310Q220 150 350 135Q480 145 482 310L455 270Q405 235 360 245Q310 240 265 280Z" fill="#171512"/>
+<path d="M278 375Q315 355 345 375M375 375Q405 355 442 375" fill="none" stroke="#171512" stroke-width="14" stroke-linecap="round"/>
+<path d="M360 390L345 470 374 475" fill="none" stroke="#171512" stroke-width="11" stroke-linecap="round"/>
+<path d="M305 530Q360 552 415 530" fill="none" stroke="#171512" stroke-width="12" stroke-linecap="round"/>
+<path d="M247 420Q220 408 220 465Q226 510 255 514M473 420Q500 408 500 465Q494 510 465 514" fill="#d9c8b7" stroke="#171512" stroke-width="11"/>
+<g fill="#76b900"><rect x="302" y="70" width="116" height="28"/><rect x="300" y="785" width="120" height="20"/></g>
+<text x="34" y="62" fill="#171512" font-family="monospace" font-size="20" letter-spacing="4">FIG. 06 / NVIDIA</text>
+<text x="38" y="850" fill="#eee8dc" stroke="#171512" stroke-width="1" paint-order="stroke" font-family="Impact,sans-serif" font-size="48" letter-spacing="2">THE GPU GATEKEEPER</text>
+</svg>
