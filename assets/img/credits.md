@@ -22,3 +22,5 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 - **Satoshi Nakamoto statue:** Fekist, CC BY-SA 4.0, photograph of the bronze-and-aluminium bust by Tamás Gilly and Réka Gergely at Graphisoft Park, Budapest. This is a public artwork representing the pseudonym, not an authenticated portrait. [File record](https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg).
 - **Beast from the Sea:** collective, Luther Bible (1534 edition), public domain. [File record](https://commons.wikimedia.org/wiki/File:Beast_from_the_sea,_Luther_Bible_(1534_edition).jpg).
 - **Italcable landing, Praia do Leme, Rio de Janeiro (1926):** uncredited historical photograph published in the Italcable album; public domain. [File record](https://commons.wikimedia.org/wiki/File:Aterramento_do_cabo_submarino_da_Italcable_na_Praia_do_Leme,_Rio_de_Janeiro_(%C3%A1lbum_de_1926).png).
+
+**Origin sidecars:** each remote image used by the site has a matching `.weborigin` sidecar named after the source image file (including its extension); the sidecar body contains only the exact source URL.
