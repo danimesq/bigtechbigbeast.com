@@ -48,3 +48,23 @@
 .profile-portrait.portrait-musk{aspect-ratio:16/9}
 .profile-portrait.portrait-musk .portrait-ink{object-fit:contain;opacity:.9}
 .portrait-stack.portrait-musk .portrait-photo{object-fit:contain;opacity:.55}
+
+
+/* Color comic-book portraits: keep the photo and SVG visible without monochrome filters. */
+.portrait-stack{filter:none!important;background:#b7aa98;overflow:hidden}
+.portrait-stack:before{background:linear-gradient(180deg,#17151208 0%,#17151212 100%);z-index:2;pointer-events:none}
+.portrait-stack:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 4px,#17151218 5px 6px),radial-gradient(circle at 2px 2px,#1715121c 1px,transparent 1.3px);background-size:auto,7px 7px;opacity:.45}
+.portrait-stack .portrait-ink{z-index:0;opacity:.9;filter:saturate(1.2) contrast(1.08);mix-blend-mode:multiply}
+.portrait-stack .portrait-photo{z-index:1;opacity:.58;filter:saturate(1.25) contrast(1.08);mix-blend-mode:normal}
+.portrait-stack .portrait-label{z-index:4;left:8px;right:auto;bottom:8px;top:auto;width:max-content;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#333;color:#fff;padding:5px 7px;font-size:clamp(6px,.72vw,8px);line-height:1.3}
+.profile-portrait.portrait-stack .portrait-photo{opacity:.58}
+.status-active{color:#40523e;background:#d9e2d3;border:1px solid #52634f}
+.status-unknown{color:#62584c;background:#e7dfd3;border:1px solid #8a7c68}
+.counterforce .status-active{background:#52634f;color:#fff;border-color:#52634f}
+.counterforce .status-unknown{background:#6d6255;color:#fff;border-color:#6d6255}
+.myth-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
+.myth-pair figure{margin:0;min-width:0;border:1px solid var(--ink);background:#171512;box-shadow:4px 4px 0 var(--red);overflow:hidden}
+.myth-pair img{display:block;width:100%;height:170px;object-fit:cover;filter:saturate(.85) contrast(1.08)}
+.myth-pair figcaption{padding:7px 8px;color:#eee8dc;font:7px/1.5 var(--mono);letter-spacing:.06em}
+@media(max-width:760px){.myth-pair img{height:120px}.myth-pair figcaption{font-size:6px}}
+@media(max-width:460px){.myth-pair{gap:7px}.myth-pair img{height:105px}}
