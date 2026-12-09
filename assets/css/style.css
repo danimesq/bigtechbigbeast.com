@@ -81,3 +81,16 @@
 /* Memorial ribbon: raster mark anchored to the lower-right of memorial portraits. */
 .mourning-ribbon{position:absolute;right:0;bottom:0;width:25%!important;height:auto!important;object-fit:contain;z-index:6;pointer-events:none;filter:none!important;mix-blend-mode:normal!important;opacity:.95}
 .memorial-portrait{position:relative}
+
+/* Neutralforce: a distinct editorial category for mixed or unresolved power profiles. */
+.main-nav a[href="#neutralforce"]{color:#5b5878}
+.neutralforce{background:#e2dfea;border-top:4px solid #716b91}
+.neutralforce .section-heading h2 span,.neutralforce .eyebrow{color:#5b5878}
+.neutralforce .dossier{border-color:#aaa4c0}
+.neutralforce .text-link{color:#514b70}
+.neutralforce .portrait{border-color:#716b91}
+.neutralforce .status-active{background:#5b5878;color:#fff;border-color:#5b5878}
+.neutralforce .status-allegation{background:#716b91;color:#fff;border-color:#716b91}
+.neutralforce .dossier-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.neutralforce .dossier-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.neutralforce .dossier-grid{grid-template-columns:1fr}}
