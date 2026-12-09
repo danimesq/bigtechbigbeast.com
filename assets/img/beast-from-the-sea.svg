@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">The Beast from the Sea, a poetic metaphor for network power</title><desc id="d">A mythic sea creature rises from dark waves while submarine internet cables coil from the ocean floor toward a distant server skyline.</desc>
+<defs><pattern id="halftone" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#eee8dc" opacity=".35"/></pattern></defs>
+<rect width="900" height="620" fill="#171512"/><path d="M0 290Q120 250 230 300T450 300T680 285T900 300V620H0Z" fill="#34312c"/><path d="M0 290Q120 250 230 300T450 300T680 285T900 300V620H0Z" fill="url(#halftone)"/>
+<g fill="none" stroke="#eee8dc" stroke-width="8" opacity=".8"><path d="M0 360Q100 315 200 360T400 360T600 360T900 350"/><path d="M0 425Q110 380 220 425T440 425T660 420T900 415"/><path d="M0 505Q120 460 240 505T480 505T720 500T900 495"/></g>
+<g fill="none" stroke="#c93627" stroke-width="16" stroke-linecap="round"><path d="M70 620C110 520 250 520 290 430S320 335 360 320"/><path d="M250 620C300 540 370 535 390 450S410 370 430 335"/><path d="M500 620C490 540 540 505 560 430S540 360 520 330"/><path d="M760 620C710 535 650 530 630 450S590 365 560 335"/></g>
+<path d="M305 325Q245 220 310 130Q355 70 450 105Q540 70 590 155Q640 250 570 330L520 390 360 390Z" fill="#d9d0c1" stroke="#eee8dc" stroke-width="13"/>
+<path d="M305 210Q255 95 365 70L390 125 430 55 460 125 510 65 525 150Q610 115 600 235L560 195 520 245 480 190 440 245 400 190 355 240Z" fill="#c93627" stroke="#171512" stroke-width="12"/>
+<g fill="#171512"><ellipse cx="390" cy="250" rx="24" ry="34"/><ellipse cx="505" cy="250" rx="24" ry="34"/></g><g fill="#eee8dc"><circle cx="397" cy="242" r="7"/><circle cx="512" cy="242" r="7"/></g>
+<path d="M395 315Q450 345 515 310" fill="none" stroke="#171512" stroke-width="14" stroke-linecap="round"/>
+<path d="M345 370Q450 420 555 370" fill="none" stroke="#c93627" stroke-width="12"/>
+<g fill="#eee8dc" opacity=".9"><rect x="70" y="160" width="90" height="110"/><rect x="170" y="190" width="70" height="80"/><rect x="700" y="160" width="90" height="110"/><rect x="800" y="205" width="55" height="65"/></g><g fill="#171512"><path d="M85 175h60v80H85zM715 175h60v80h-60z"/></g>
+<text x="32" y="48" fill="#eee8dc" font-family="monospace" font-size="20" letter-spacing="4">THE OLD IMAGE / THE NEW OCEAN</text><text x="34" y="580" fill="#eee8dc" font-family="Impact,sans-serif" font-size="30" letter-spacing="2">CABLES BELOW. EMPIRES ABOVE.</text>
+</svg>
