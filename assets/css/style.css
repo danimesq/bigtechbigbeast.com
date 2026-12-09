@@ -68,3 +68,12 @@
 .myth-pair figcaption{padding:7px 8px;color:#eee8dc;font:7px/1.5 var(--mono);letter-spacing:.06em}
 @media(max-width:760px){.myth-pair img{height:120px}.myth-pair figcaption{font-size:6px}}
 @media(max-width:460px){.myth-pair{gap:7px}.myth-pair img{height:105px}}
+
+
+/* The inauguration portrait now anchors the hero above its deck. */
+.hero-musk-feature{display:block;width:min(100%,220px);margin:22px 0 25px;text-decoration:none;box-shadow:7px 7px 0 var(--red)}
+.hero-musk-tile{width:100%;aspect-ratio:1;height:auto;border:1px solid var(--ink);background:#b7aa98}
+.hero-musk-tile .portrait-photo{object-fit:contain!important;opacity:.72!important;background:#b7aa98}
+.hero-musk-tile .portrait-ink{object-fit:contain!important}
+.hero-musk-feature:hover .hero-musk-tile{filter:contrast(1.08)}
+@media(max-width:760px){.hero-musk-feature{width:min(100%,190px);margin-top:8px}}
