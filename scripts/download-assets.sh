@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Download every asset described by a *.weborigin sidecar.
+# Download every asset beside the *.weborigin sidecar that describes it.
 # Run from any directory: scripts/download-assets.sh [--dry-run] [--force] [--root DIR]
 
 set -Eeuo pipefail
@@ -21,7 +21,8 @@ Options:
   -h, --help   Show this help
 
 Each *.weborigin file must contain an HTTP(S) URL on its first non-empty line.
-Files are placed in img/, fonts/, or assets/ according to their extension.
+The downloaded file is written beside its sidecar, with only the .weborigin
+suffix removed. For example, img/photo.jpg.weborigin becomes img/photo.jpg.
 EOF
 }
 
@@ -45,37 +46,16 @@ command -v curl >/dev/null 2>&1 || {
   exit 127
 }
 
-# Keep asset classes predictable so HTML fallbacks can use stable local paths.
-mkdir -p "$ROOT/img" "$ROOT/fonts" "$ROOT/assets"
-
 total=0
 downloaded=0
 skipped=0
 failed=0
 
-destination_for() {
-  local filename="$1"
-  local extension="${filename##*.}"
-  extension="$(printf '%s' "$extension" | tr '[:upper:]' '[:lower:]')"
-
-  case "$extension" in
-    woff|woff2|ttf|otf|eot)
-      printf '%s/fonts/%s' "$ROOT" "$filename"
-      ;;
-    png|jpg|jpeg|gif|svg|webp|avif|bmp|ico|tif|tiff)
-      printf '%s/img/%s' "$ROOT" "$filename"
-      ;;
-    *)
-      printf '%s/assets/%s' "$ROOT" "$filename"
-      ;;
-  esac
-}
-
 while IFS= read -r -d '' sidecar; do
   ((total += 1))
   relative_sidecar="${sidecar#"$ROOT"/}"
-  filename="${sidecar##*/}"
-  filename="${filename%.weborigin}"
+  destination="${sidecar%.weborigin}"
+  relative_destination="${destination#"$ROOT"/}"
 
   # Read the first non-empty line. Sidecars are intentionally plain-text URL files.
   url=''
@@ -93,9 +73,6 @@ while IFS= read -r -d '' sidecar; do
     continue
   fi
 
-  destination="$(destination_for "$filename")"
-  relative_destination="${destination#"$ROOT"/}"
-
   if [[ -e "$destination" && "$FORCE" -ne 1 ]]; then
     printf '[SKIP] %s (already exists)\n' "$relative_destination"
     ((skipped += 1))
@@ -108,7 +85,7 @@ while IFS= read -r -d '' sidecar; do
     continue
   fi
 
-  mkdir -p "$(dirname -- "$destination")"
+  # The sidecar already lives in the destination directory, so no mkdir is needed.
   temporary_file="$(mktemp "${destination}.part.XXXXXX")"
 
   printf '[GET ] %s\n' "$relative_destination"
