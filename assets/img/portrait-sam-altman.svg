@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+<title id="title">Editorial caricature of Sam Altman</title>
+<desc id="desc">A stylized comic-book portrait of Sam Altman, framed by an iris-like biometric ring and an abstract AI network. The image is original editorial illustration.</desc>
+<defs>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.8" fill="#171512" opacity=".38"/></pattern>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#d9d0c1"/><stop offset="1" stop-color="#b9ad9d"/></linearGradient>
+</defs>
+<rect width="720" height="900" fill="url(#paper)"/><rect width="720" height="900" fill="url(#dots)"/>
+<g fill="none" stroke="#171512" stroke-width="9" opacity=".85">
+  <circle cx="360" cy="310" r="225" stroke-dasharray="7 17"/>
+  <circle cx="360" cy="310" r="190" stroke="#c93627" stroke-width="5" stroke-dasharray="55 18 4 18"/>
+  <path d="M360 68V130M360 490V550M118 310H175M545 310H602"/>
+  <path d="M120 150L190 205M600 150L530 205M120 470L190 415M600 470L530 415"/>
+</g>
+<g fill="#171512"><circle cx="360" cy="85" r="9"/><circle cx="360" cy="535" r="9"/><circle cx="130" cy="310" r="9"/><circle cx="590" cy="310" r="9"/></g>
+<path d="M105 900Q132 710 254 662L466 662Q588 710 615 900Z" fill="#25211d" stroke="#171512" stroke-width="13"/>
+<path d="M257 668L360 818 463 668 508 900H212Z" fill="#eee8dc" stroke="#171512" stroke-width="12"/>
+<path d="M270 655L360 740 450 655" fill="none" stroke="#c93627" stroke-width="10"/>
+<path d="M258 230Q360 175 462 230L474 440Q462 575 360 615Q258 575 246 440Z" fill="#e0d7ca" stroke="#171512" stroke-width="13"/>
+<path d="M245 315Q224 170 340 142Q410 122 466 195Q497 250 475 330L448 278Q409 240 360 250Q306 246 265 288Z" fill="#171512"/>
+<path d="M280 375Q315 351 345 374M375 374Q405 351 440 375" fill="none" stroke="#171512" stroke-width="14" stroke-linecap="round"/>
+<path d="M280 390L344 390M376 390L440 390" stroke="#c93627" stroke-width="7" stroke-linecap="round"/>
+<path d="M360 397L345 475 373 478" fill="none" stroke="#171512" stroke-width="11" stroke-linecap="round"/>
+<path d="M309 530Q360 550 411 530" fill="none" stroke="#171512" stroke-width="12" stroke-linecap="round"/>
+<path d="M247 420Q220 408 220 465Q226 510 255 514M473 420Q500 408 500 465Q494 510 465 514" fill="#e0d7ca" stroke="#171512" stroke-width="11"/>
+<g fill="none" stroke="#c93627" stroke-width="7"><path d="M55 615Q140 540 200 575M665 615Q580 540 520 575"/><path d="M60 660L170 630 205 650M660 660L550 630 515 650"/></g>
+<g fill="#171512"><rect x="55" y="690" width="95" height="8"/><rect x="570" y="690" width="95" height="8"/></g>
+<text x="34" y="62" fill="#171512" font-family="monospace" font-size="20" letter-spacing="4">FIG. 05 / OPENAI · WORLD</text>
+<text x="38" y="850" fill="#eee8dc" stroke="#171512" stroke-width="1" paint-order="stroke" font-family="Impact,sans-serif" font-size="46" letter-spacing="2">THE MISSION BROKER</text>
+</svg>
