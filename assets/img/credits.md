@@ -28,3 +28,12 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 
 - **Vivian Jenna Wilson:** Desigual Fall/Winter 2026 *Born to Disobey* campaign photograph, reproduced by Vogue México. [Campaign coverage and image](https://www.vogue.mx/articulo/desigual-y-vivian-jenna-wilson-confirman-la-libertad-como-tendencia-otono-2026).
 - **Tamas Kocsis:** public GitHub avatar for the ZeroNet developer account [shortcutme](https://github.com/shortcutme). The project and founder identification are independently documented by DWeb Camp and Tarnkappe.
+
+- **Cédric Moreau:** public avatar from the Duniter contributor profile. [Contributor profile](https://duniter.fr/contributeurs/cgeek/).
+- **Stéphane Laborde:** photograph with Richard Stallman, Wikimedia Commons, CC BY-SA; used as an honourable mention on the Cédric Moreau profile. [File record](https://commons.wikimedia.org/wiki/File:Galuel_RMS_-_free_as_free_speech,_not_as_free_beer.png).
+- **Martin Köppelmann:** public GitHub profile avatar. [Profile](https://github.com/koeppelmann).
+- **Paul Boes:** public academic profile photograph from alphaXiv; used as an honourable mention on the Martin Köppelmann profile. [Profile](https://www.alphaxiv.org/@paul-boes).
+- **Friederike Ernst:** public profile avatar for @tw_tter; used as an honourable mention on the Martin Köppelmann profile. [Public profile](https://x.com/tw_tter).
+- **Linus Torvalds:** Césavr, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:LinusTorvalds.jpg).
+- **Ian Murdock:** photograph from Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:IanMurdock_(cropped).jpg).
+- **Jeremy Soller:** public GitHub profile avatar. [Profile](https://github.com/jackpot51).
