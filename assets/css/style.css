@@ -103,3 +103,11 @@
 .folderstamp-card{width:25%;height:auto;right:7px;top:7px}
 .portrait-stack .folderstamp{z-index:5}
 @media(max-width:520px){.folderstamp{width:28%}.folderstamp-card{width:24%}}
+
+
+/* Language switch injected by the client-side i18n module. */
+.language-switch{display:flex;align-items:center;gap:7px;margin-top:10px;font:500 11px var(--mono);letter-spacing:.08em;color:var(--muted)}
+.language-switch button{border:0;background:transparent;color:var(--muted);padding:4px 2px;font:inherit;cursor:pointer}
+.language-switch button:hover,.language-switch button.active{color:var(--red);text-decoration:underline;text-underline-offset:4px}
+.language-switch button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:650px){.language-switch{justify-content:flex-end;margin-top:8px}}
