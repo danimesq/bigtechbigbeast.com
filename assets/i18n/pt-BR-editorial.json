@@ -693,7 +693,10 @@
     "TRANSPARENCY": "TRANSPARÊNCIA",
     "IS NOT A SIMPLE SWITCH": "NÃO É UM INTERRUPTOR SIMPLES",
     "A GUILTY PLEA": "UMA DECLARAÇÃO DE CULPA",
-    "AND A PRESS-FREEDOM PRECEDENT": "E UM PRECEDENTE PARA A LIBERDADE DE IMPRENSA"
+    "AND A PRESS-FREEDOM PRECEDENT": "E UM PRECEDENTE PARA A LIBERDADE DE IMPRENSA",
+    "Language": "Idioma",
+    "English": "Inglês",
+    "Big Tech, Big Beast home": "Página inicial de Big Tech, Big Beast"
   },
   "dossiers": {
     "aaron-swartz": {
