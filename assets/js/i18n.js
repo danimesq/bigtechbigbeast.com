@@ -127,6 +127,20 @@
         const response = await fetch(basePath + "assets/i18n/pt-BR.json", { cache: "no-cache" });
         if (!response.ok) throw new Error("HTTP " + response.status);
         catalog = await response.json();
+        // Load page-specific editorial translations after the shared interface catalog.
+        const dossierMatch = location.pathname.match(/\\/dossiers\\/([^/]+)\\.html$/);
+        if (dossierMatch) {
+          const dossierResponse = await fetch(basePath + "assets/i18n/dossiers/" + dossierMatch[1] + ".json", { cache: "no-cache" });
+          if (dossierResponse.ok) {
+            const dossierCatalog = await dossierResponse.json();
+            catalog.text = { ...(catalog.text || {}), ...(dossierCatalog.text || {}) };
+            catalog.attributes = { ...(catalog.attributes || {}), ...(dossierCatalog.attributes || {}) };
+            if (dossierCatalog.documentTitles) catalog.documentTitles = { ...(catalog.documentTitles || {}), ...dossierCatalog.documentTitles };
+            if (dossierCatalog.descriptions) catalog.descriptions = { ...(catalog.descriptions || {}), ...dossierCatalog.descriptions };
+          } else if (dossierResponse.status !== 404) {
+            throw new Error("Dossier catalog HTTP " + dossierResponse.status);
+          }
+        }
       } catch (error) {
         console.error("[i18n] Could not load Portuguese catalog; keeping English.", error);
         activeLanguage = DEFAULT_LANGUAGE;
