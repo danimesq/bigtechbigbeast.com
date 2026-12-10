@@ -46,3 +46,15 @@ Corrections, primary documents and carefully sourced research are welcome. Pleas
 ## License
 
 The source code is provided under the MIT License. Editorial text, photographs and third-party materials remain subject to their respective rights and licenses unless explicitly stated otherwise.
+
+
+## Internationalization (i18n)
+
+The site remains a static HTML/CSS/JavaScript project. Client-side language support currently provides English (US) and Brazilian Portuguese (PT-BR), with no framework or build step.
+
+- `assets/js/i18n.js`: detects the browser language, remembers a manual choice in `localStorage`, updates the document language and injects the language switch.
+- `assets/i18n/pt-BR.json`: Brazilian Portuguese translation catalog. English is the source language and fallback.
+- The language switch is available on the front page and dossier pages.
+- Add translations as exact source-text entries under `text` in the locale JSON. Text nodes are translated without replacing surrounding HTML markup. Attribute and document metadata translations can be added under `attributes`, `documentTitle` and `description`.
+
+The catalog is intentionally incremental: any source string without a Portuguese entry remains in English. This prevents missing translations from breaking content or links. Review and expand dossier-specific translations as editorial copy changes.
