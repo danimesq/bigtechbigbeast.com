@@ -1,6 +1,7 @@
 /* Client-side language support for Big Tech, Big Beast. */
 (() => {
   "use strict";
+
   const SUPPORTED = ["en-US", "pt-BR"];
   const STORAGE_KEY = "btbb-language";
   const DEFAULT_LANGUAGE = "en-US";
@@ -52,10 +53,9 @@
       if (!originalText.has(node)) originalText.set(node, node.nodeValue);
       const source = originalText.get(node);
       const key = source.trim();
-      const slug = location.pathname.split("/").pop().replace(/\\.html$/i, "");
-      const translated = catalog.dossiers?.[slug]?.[key] || catalog.text?.[key] || key;
-      const leading = source.match(/^\\s*/)?.[0] || "";
-      const trailing = source.match(/\\s*$/)?.[0] || "";
+      const translated = catalog.text?.[key] || key;
+      const leading = source.match(/^\s*/)?.[0] || "";
+      const trailing = source.match(/\s*$/)?.[0] || "";
       node.nodeValue = leading + translated + trailing;
     }
   };
@@ -115,6 +115,7 @@
     activeLanguage = normalized;
     document.documentElement.lang = normalized;
     document.documentElement.dataset.language = normalized;
+
     try {
       localStorage.setItem(STORAGE_KEY, normalized);
     } catch (error) {
@@ -125,48 +126,29 @@
     if (normalized !== DEFAULT_LANGUAGE) {
       try {
         const response = await fetch(basePath + "assets/i18n/pt-BR.json", { cache: "no-cache" });
-        if (!response.ok) throw new Error("HTTP " + response.status);
+        if (!response.ok) throw new Error("Shared catalog HTTP " + response.status);
         catalog = await response.json();
-        const dossierResponse = await fetch(basePath + "assets/i18n/pt-BR-dossiers.json", { cache: "no-cache" });
-        if (dossierResponse.ok) {
-          const dossierCatalog = await dossierResponse.json();
-          catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog };
-          const dossierResponse2 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-2.json", { cache: "no-cache" });
-          if (dossierResponse2.ok) {
-            const dossierCatalog2 = await dossierResponse2.json();
-            catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog2 };
-            const dossierResponse3 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-3.json", { cache: "no-cache" });
-            if (dossierResponse3.ok) {
-              const dossierCatalog3 = await dossierResponse3.json();
-              catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog3 };
-              const dossierResponse4 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-4.json", { cache: "no-cache" });
-              if (dossierResponse4.ok) {
-                const dossierCatalog4 = await dossierResponse4.json();
-                catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog4 };
-              }
-            }
-          }
-        }
-        // Load page-specific editorial translations after the shared interface catalog.
-        const dossierMatch = location.pathname.match(/\\/dossiers\\/([^/]+)\\.html$/);
+
+        // Each dossier has a focused catalog, keeping long editorial translations modular.
+        const dossierMatch = location.pathname.match(/\/dossiers\/([^/]+)\.html$/);
         if (dossierMatch) {
           const dossierResponse = await fetch(basePath + "assets/i18n/dossiers/" + dossierMatch[1] + ".json", { cache: "no-cache" });
-          if (dossierResponse.ok) {
-            const dossierCatalog = await dossierResponse.json();
-            catalog.text = { ...(catalog.text || {}), ...(dossierCatalog.text || {}) };
-            catalog.attributes = { ...(catalog.attributes || {}), ...(dossierCatalog.attributes || {}) };
-            if (dossierCatalog.documentTitles) catalog.documentTitles = { ...(catalog.documentTitles || {}), ...dossierCatalog.documentTitles };
-            if (dossierCatalog.descriptions) catalog.descriptions = { ...(catalog.descriptions || {}), ...dossierCatalog.descriptions };
-          } else if (dossierResponse.status !== 404) {
-            throw new Error("Dossier catalog HTTP " + dossierResponse.status);
-          }
+          if (!dossierResponse.ok) throw new Error("Dossier catalog HTTP " + dossierResponse.status);
+          const dossierCatalog = await dossierResponse.json();
+          catalog.text = { ...(catalog.text || {}), ...(dossierCatalog.text || {}) };
+          catalog.attributes = { ...(catalog.attributes || {}), ...(dossierCatalog.attributes || {}) };
+          catalog.documentTitles = { ...(catalog.documentTitles || {}), ...(dossierCatalog.documentTitles || {}) };
+          catalog.descriptions = { ...(catalog.descriptions || {}), ...(dossierCatalog.descriptions || {}) };
         }
       } catch (error) {
         console.error("[i18n] Could not load Portuguese catalog; keeping English.", error);
+        catalog = {};
         activeLanguage = DEFAULT_LANGUAGE;
         document.documentElement.lang = DEFAULT_LANGUAGE;
+        document.documentElement.dataset.language = DEFAULT_LANGUAGE;
       }
     }
+
     translateTextNodes(document.body);
     translateAttributes();
     updateLanguageControl();
