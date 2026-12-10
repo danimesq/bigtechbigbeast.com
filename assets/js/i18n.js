@@ -135,6 +135,11 @@
           if (dossierResponse2.ok) {
             const dossierCatalog2 = await dossierResponse2.json();
             catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog2 };
+            const dossierResponse3 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-3.json", { cache: "no-cache" });
+            if (dossierResponse3.ok) {
+              const dossierCatalog3 = await dossierResponse3.json();
+              catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog3 };
+            }
           }
         }
         // Load page-specific editorial translations after the shared interface catalog.
