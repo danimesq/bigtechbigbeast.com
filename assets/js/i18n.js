@@ -131,6 +131,11 @@
         if (dossierResponse.ok) {
           const dossierCatalog = await dossierResponse.json();
           catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog };
+          const dossierResponse2 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-2.json", { cache: "no-cache" });
+          if (dossierResponse2.ok) {
+            const dossierCatalog2 = await dossierResponse2.json();
+            catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog2 };
+          }
         }
         // Load page-specific editorial translations after the shared interface catalog.
         const dossierMatch = location.pathname.match(/\\/dossiers\\/([^/]+)\\.html$/);
