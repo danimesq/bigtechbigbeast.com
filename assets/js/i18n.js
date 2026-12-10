@@ -37,7 +37,8 @@
   };
 
   const translateKey = key => {
-    const exact = catalog.text?.[key];
+    const slug = location.pathname.split("/").pop().replace(/\\.html$/i, "");
+    const exact = catalog.dossierText?.[key] || catalog.text?.[key];
     if (exact) return exact;
     const prefixes = [
       ["POWER INDEX /", "ÍNDICE DO PODER /"],
@@ -163,10 +164,29 @@
           const dossierResponse = await fetch(basePath + "assets/i18n/dossiers/" + dossierMatch[1] + ".json", { cache: "no-cache" });
           if (!dossierResponse.ok) throw new Error("Dossier catalog HTTP " + dossierResponse.status);
           const dossierCatalog = await dossierResponse.json();
-          catalog.text = { ...(catalog.text || {}), ...(dossierCatalog.text || {}) };
+          catalog.dossierText = { ...(dossierCatalog.text || {}) };
           catalog.attributes = { ...(catalog.attributes || {}), ...(dossierCatalog.attributes || {}) };
           catalog.documentTitles = { ...(catalog.documentTitles || {}), ...(dossierCatalog.documentTitles || {}) };
           catalog.descriptions = { ...(catalog.descriptions || {}), ...(dossierCatalog.descriptions || {}) };
+
+          // Merge shared and per-dossier editorial translation batches.
+          const batchPaths = [
+            "pt-BR-dossiers.json",
+            "pt-BR-dossiers-2.json",
+            "pt-BR-dossiers-3.json",
+            "pt-BR-dossiers-4.json",
+            "pt-BR-dossiers-5.json",
+            "pt-BR-dossiers-6.json"
+          ];
+          for (const batchPath of batchPaths) {
+            const batchResponse = await fetch(basePath + "assets/i18n/" + batchPath, { cache: "no-cache" });
+            if (!batchResponse.ok) throw new Error("Translation batch HTTP " + batchResponse.status + ": " + batchPath);
+            const batch = await batchResponse.json();
+            catalog.text = { ...(catalog.text || {}), ...(batch.text || {}) };
+            catalog.dossierText = { ...(catalog.dossierText || {}), ...(batch.dossiers?.[dossierMatch[1]] || {}) };
+            if (batch.documentTitleBySlug?.[dossierMatch[1]]) catalog.pageTitle = batch.documentTitleBySlug[dossierMatch[1]];
+            if (batch.descriptionBySlug?.[dossierMatch[1]]) catalog.pageDescription = batch.descriptionBySlug[dossierMatch[1]];
+          }
         }
       } catch (error) {
         console.error("[i18n] Could not load Portuguese catalog; keeping English.", error);
