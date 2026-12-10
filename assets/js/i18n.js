@@ -73,9 +73,9 @@
         }
       });
     }
-    document.title = catalog.documentTitle || originalTitle;
+    document.title = catalog.documentTitles?.[originalTitle] || originalTitle;
     const description = document.querySelector('meta[name="description"]');
-    if (description) description.content = catalog.description || originalDescription;
+    if (description) description.content = catalog.descriptions?.[originalDescription] || originalDescription;
   };
 
   const addLanguageControl = () => {
