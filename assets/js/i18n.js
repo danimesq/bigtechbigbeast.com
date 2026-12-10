@@ -1,12 +1,17 @@
 /* Client-side language support for Big Tech, Big Beast. */
 (() => {
   "use strict";
-
   const SUPPORTED = ["en-US", "pt-BR"];
   const STORAGE_KEY = "btbb-language";
   const DEFAULT_LANGUAGE = "en-US";
-  const currentPath = location.pathname;
-  const basePath = currentPath.includes("/dossiers/") ? "../" : "./";
+  const basePath = location.pathname.includes("/dossiers/") ? "../" : "./";
+  const originalText = new WeakMap();
+  const originalAttributes = new WeakMap();
+  const originalTitle = document.title;
+  const descriptionElement = document.querySelector('meta[name="description"]');
+  const originalDescription = descriptionElement?.content || "";
+  let catalog = {};
+  let activeLanguage = DEFAULT_LANGUAGE;
 
   const normalizeLanguage = value => {
     if (!value) return null;
@@ -23,20 +28,15 @@
     } catch (error) {
       console.warn("[i18n] localStorage unavailable; using browser preference.", error);
     }
-    const preferences = navigator.languages || [navigator.language];
-    for (const preference of preferences) {
+    for (const preference of (navigator.languages || [navigator.language])) {
       const detected = normalizeLanguage(preference);
       if (detected) return detected;
     }
     return DEFAULT_LANGUAGE;
   };
 
-  let catalog = {};
-  let activeLanguage = DEFAULT_LANGUAGE;
-
-  // Replace only complete text nodes, preserving markup and links around them.
+  // Translate complete text nodes without destroying surrounding markup.
   const translateTextNodes = root => {
-    if (!catalog || !Object.keys(catalog).length) return;
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode(node) {
         const parent = node.parentElement;
@@ -49,28 +49,33 @@
     const nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     for (const node of nodes) {
-      const original = node.nodeValue.trim();
-      const translated = catalog.text?.[original];
-      if (translated) {
-        const leading = node.nodeValue.match(/^\s*/)?.[0] || "";
-        const trailing = node.nodeValue.match(/\s*$/)?.[0] || "";
-        node.nodeValue = leading + translated + trailing;
-      }
+      if (!originalText.has(node)) originalText.set(node, node.nodeValue);
+      const source = originalText.get(node);
+      const key = source.trim();
+      const translated = catalog.text?.[key] || key;
+      const leading = source.match(/^\\s*/)?.[0] || "";
+      const trailing = source.match(/\\s*$/)?.[0] || "";
+      node.nodeValue = leading + translated + trailing;
     }
   };
 
   const translateAttributes = () => {
-    const attributeMap = catalog.attributes || {};
-    for (const [selector, attributes] of Object.entries(attributeMap)) {
+    for (const [selector, attributes] of Object.entries(catalog.attributes || {})) {
       document.querySelectorAll(selector).forEach(element => {
+        let saved = originalAttributes.get(element);
+        if (!saved) {
+          saved = {};
+          originalAttributes.set(element, saved);
+        }
         for (const [attribute, value] of Object.entries(attributes)) {
+          if (!(attribute in saved)) saved[attribute] = element.getAttribute(attribute);
           element.setAttribute(attribute, value);
         }
       });
     }
-    if (catalog.documentTitle) document.title = catalog.documentTitle;
+    document.title = catalog.documentTitle || originalTitle;
     const description = document.querySelector('meta[name="description"]');
-    if (description && catalog.description) description.content = catalog.description;
+    if (description) description.content = catalog.description || originalDescription;
   };
 
   const addLanguageControl = () => {
