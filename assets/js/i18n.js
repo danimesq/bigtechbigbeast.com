@@ -14,6 +14,7 @@
   const originalDescription = descriptionElement?.content || "";
   let catalog = {};
   let activeLanguage = DEFAULT_LANGUAGE;
+  let languageRequestId = 0;
 
   const normalizeLanguage = value => {
     if (!value) return null;
@@ -161,6 +162,8 @@
   };
 
   const updateLanguageControl = () => {
+    const switcher = document.querySelector(".language-switch");
+    if (switcher) switcher.setAttribute("aria-label", activeLanguage === "pt-BR" ? "Idioma" : "Language");
     document.querySelectorAll(".language-switch button").forEach(button => {
       const selected = button.dataset.language === activeLanguage;
       button.classList.toggle("active", selected);
@@ -171,6 +174,7 @@
   const setLanguage = async language => {
     const normalized = normalizeLanguage(language);
     if (!normalized || !SUPPORTED.includes(normalized)) return;
+    const requestId = ++languageRequestId;
     activeLanguage = normalized;
     document.documentElement.lang = normalized;
     document.documentElement.dataset.language = normalized;
@@ -209,6 +213,7 @@
           catalog.attributes = { ...(catalog.attributes || {}), ...(dossierCatalog.attributes || {}) };
         }
       } catch (error) {
+        if (requestId !== languageRequestId) return;
         console.error("[i18n] Could not load Portuguese catalog; keeping English.", error);
         catalog = {};
         activeLanguage = DEFAULT_LANGUAGE;
@@ -217,6 +222,7 @@
       }
     }
 
+    if (requestId !== languageRequestId) return;
     translateTextNodes(document.body);
     translateAttributes();
     updateLanguageControl();
