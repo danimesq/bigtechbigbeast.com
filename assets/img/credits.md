@@ -37,3 +37,13 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 - **Linus Torvalds:** Césavr, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:LinusTorvalds.jpg).
 - **Ian Murdock:** photograph from Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:IanMurdock_(cropped).jpg).
 - **Jeremy Soller:** public GitHub profile avatar. [Profile](https://github.com/jackpot51).
+
+- **Peter Thiel:** David Orban, CC BY 2.0. [File record](https://commons.wikimedia.org/wiki/File:Peter_Thiel.jpg).
+- **Alexander Karp:** Benamischarfstein, CC BY-SA 4.0. [File record](https://commons.wikimedia.org/wiki/File:Alex-karp.jpg).
+- **Sundar Pichai:** Maurizio Pesce, CC BY 2.0. [File record](https://commons.wikimedia.org/wiki/File:Sundar_Pichai.jpg).
+- **Brewster Kahle:** Free Software Foundation speaker photograph. [Image source](https://my.fsf.org/sites/default/files/webform/Brewster-Kahle.jpeg).
+- **Alexandra Elbakyan:** Apneet Jolly, CC BY 2.0. [File record](https://commons.wikimedia.org/wiki/File:Alexandra_Elbakyan1.jpg).
+- **Julian Assange:** Adam Feuer, CC BY-SA 2.0. [File record](https://commons.wikimedia.org/wiki/File:Julian_Assange.jpg).
+- **Edward Snowden:** Laura Poitras / Praxis Films, CC BY 3.0. [File record](https://commons.wikimedia.org/wiki/File:Edward_Snowden.jpg).
+
+All seven portraits are paired with original editorial SVG overlays and original folder-stamp SVGs. The photograph remains a separate documentary source, with the attribution and license recorded above.
