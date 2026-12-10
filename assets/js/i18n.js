@@ -169,23 +169,20 @@
           catalog.documentTitles = { ...(catalog.documentTitles || {}), ...(dossierCatalog.documentTitles || {}) };
           catalog.descriptions = { ...(catalog.descriptions || {}), ...(dossierCatalog.descriptions || {}) };
 
-          // Merge shared and per-dossier editorial translation batches.
-          const batchPaths = [
-            "pt-BR-dossiers.json",
-            "pt-BR-dossiers-2.json",
-            "pt-BR-dossiers-3.json",
-            "pt-BR-dossiers-4.json",
-            "pt-BR-dossiers-5.json",
-            "pt-BR-dossiers-6.json"
-          ];
-          for (const batchPath of batchPaths) {
-            const batchResponse = await fetch(basePath + "assets/i18n/" + batchPath, { cache: "no-cache" });
-            if (!batchResponse.ok) throw new Error("Translation batch HTTP " + batchResponse.status + ": " + batchPath);
-            const batch = await batchResponse.json();
-            catalog.text = { ...(catalog.text || {}), ...(batch.text || {}) };
-            catalog.dossierText = { ...(catalog.dossierText || {}), ...(batch.dossiers?.[dossierMatch[1]] || {}) };
-            if (batch.documentTitleBySlug?.[dossierMatch[1]]) catalog.pageTitle = batch.documentTitleBySlug[dossierMatch[1]];
-            if (batch.descriptionBySlug?.[dossierMatch[1]]) catalog.pageDescription = batch.descriptionBySlug[dossierMatch[1]];
+          // Merge the consolidated editorial catalog with this page's focused file.
+          const editorialResponse = await fetch(basePath + "assets/i18n/pt-BR-editorial.json", { cache: "no-cache" });
+          if (!editorialResponse.ok) throw new Error("Editorial catalog HTTP " + editorialResponse.status);
+          const editorialCatalog = await editorialResponse.json();
+          catalog.text = { ...(catalog.text || {}), ...(editorialCatalog.text || {}) };
+          catalog.dossierText = {
+            ...(catalog.dossierText || {}),
+            ...(editorialCatalog.dossiers?.[dossierMatch[1]] || {})
+          };
+          if (editorialCatalog.documentTitleBySlug?.[dossierMatch[1]]) {
+            catalog.pageTitle = editorialCatalog.documentTitleBySlug[dossierMatch[1]];
+          }
+          if (editorialCatalog.descriptionBySlug?.[dossierMatch[1]]) {
+            catalog.pageDescription = editorialCatalog.descriptionBySlug[dossierMatch[1]];
           }
         }
       } catch (error) {
