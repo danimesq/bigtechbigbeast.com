@@ -51,6 +51,8 @@
       ["DOSSIER /", "DOSSIÊ /"],
       ["Photo:", "Foto:"],
       ["Photograph:", "Fotografia:"],
+      ["Photograph of ", "Fotografia de "],
+      ["Image of ", "Imagem de "],
       ["Photograph source:", "Fonte da fotografia:"],
       ["Photo source:", "Fonte da fotografia:"],
       ["Source and license", "Fonte e licença"],
@@ -112,6 +114,25 @@
         }
       });
     }
+
+    // Translate accessible labels and image descriptions when a matching entry exists.
+    const translatableAttributes = ["aria-label", "alt", "title", "placeholder"];
+    document.querySelectorAll(translatableAttributes.map(attribute => "[" + attribute + "]").join(",")).forEach(element => {
+      for (const attribute of translatableAttributes) {
+        const value = element.getAttribute(attribute);
+        if (!value) continue;
+        const translated = translateKey(value.trim());
+        if (translated !== value.trim()) {
+          let saved = originalAttributes.get(element);
+          if (!saved) {
+            saved = {};
+            originalAttributes.set(element, saved);
+          }
+          if (!(attribute in saved)) saved[attribute] = value;
+          element.setAttribute(attribute, translated);
+        }
+      }
+    });
 
     document.title = (dossierSlug && catalog.documentTitleBySlug?.[dossierSlug])
       || catalog.documentTitles?.[originalTitle]
