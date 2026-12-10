@@ -13,10 +13,10 @@
     "ABOUT": "SOBRE",
     "NO ONE IS ABOVE SCRUTINY.": "NINGUÉM ESTÁ ACIMA DO ESCRUTÍNIO.",
     "SPECIAL INVESTIGATION / ISSUE Nº 001": "INVESTIGAÇÃO ESPECIAL / EDIÇÃO Nº 001",
-    "THEY BUILT": "ELAS CONSTRUÍRAM",
-    "THE MACHINES.": "AS MÁQUINAS.",
+    "THEY BUILT": "QUEM CONSTRUIU",
+    "THE MACHINES.": "AS MÁQUINAS?",
     "WHO HOLDS": "QUEM",
-    "THEM ACCOUNTABLE?": "AS RESPONSABILIZA?",
+    "THEM ACCOUNTABLE?": "RESPONDE POR ISSO?",
     "A growing public record of concentrated power, corporate conduct and the people making decisions that shape our digital lives.": "Um registro público em expansão sobre poder concentrado, conduta corporativa e as pessoas que tomam decisões capazes de moldar nossas vidas digitais.",
     "ENTER THE DOSSIERS": "EXPLORAR OS DOSSIÊS",
     "POWER LEAVES A PAPER TRAIL.": "O PODER DEIXA RASTROS DOCUMENTAIS.",
@@ -40,7 +40,7 @@
     "READ THE MEMORIAL ↗": "LER MEMORIAL ↗",
     "THE COUNTERFORCE / 001—∞": "CONTRAFORÇA / 001—∞",
     "THOSE WHO OPENED THE GATES.": "QUEM ABRIU OS PORTÕES.",
-    "Builders, whistleblowers, writers and advocates who expanded access, challenged secrecy or defended the public's agency online. No sainthood required: their work and its limits remain open to examination.": "Construtoras, denunciantes, escritoras e ativistas que ampliaram o acesso, desafiaram o sigilo ou defenderam a autonomia pública na internet. Não exigimos santidade: suas contribuições e limitações continuam abertas ao exame.",
+    "Builders, whistleblowers, writers and advocates who expanded access, challenged secrecy or defended the public's agency online. No sainthood required: their work and its limits remain open to examination.": "Pessoas que construíram, denunciaram, escreveram e defenderam a ampliação do acesso, desafiaram o sigilo ou protegeram a autonomia do público na internet. Não é preciso santificá-las: suas contribuições e limitações continuam abertas ao exame.",
     "ACTIVE": "EM ATIVIDADE",
     "MEMORIAL": "MEMORIAL",
     "IDENTITY UNKNOWN": "IDENTIDADE DESCONHECIDA",
@@ -49,7 +49,7 @@
     "People and institutions whose work can create meaningful alternatives while their governance, concentration of authority or mixed public impact resists a simple hero-or-villain classification. Neutral is not acquittal; it is a demand for more precise accounting.": "Pessoas e instituições cujo trabalho pode criar alternativas relevantes, mas cuja governança, concentração de autoridade ou impacto público ambivalente não cabe numa classificação simples entre heroísmo e vilania. Neutralidade não é absolvição: é uma exigência de análise mais precisa.",
     "WHY THIS EXISTS": "POR QUE ISTO EXISTE",
     "POWER SHOULD HAVE A PAPER TRAIL.": "O PODER PRECISA DE DEIXAR RASTROS.",
-    "Technology is not abstract. It is built, funded, governed and deployed by people and institutions. Their decisions affect workers, creators, users, public debate and access to knowledge. Big Tech, Big Beast is an independent editorial project documenting that power. The comic-book language is satire; the evidence is serious. Read the sources, challenge our conclusions and send corrections.": "A tecnologia não é abstrata. Ela é construída, financiada, governada e implantada por pessoas e instituições. Suas decisões afetam trabalhadoras, criadores, usuários, o debate público e o acesso ao conhecimento. Big Tech, Big Beast é um projeto editorial independente que documenta esse poder. A linguagem de quadrinhos é sátira; as evidências são coisa séria. Leia as fontes, questione nossas conclusões e envie correções.",
+    "Technology is not abstract. It is built, funded, governed and deployed by people and institutions. Their decisions affect workers, creators, users, public debate and access to knowledge. Big Tech, Big Beast is an independent editorial project documenting that power. The comic-book language is satire; the evidence is serious. Read the sources, challenge our conclusions and send corrections.": "A tecnologia não é abstrata. Ela é construída, financiada, governada e implementada por pessoas e instituições. Suas decisões afetam trabalhadores, criadores, usuários, o debate público e o acesso ao conhecimento. Big Tech, Big Beast é um projeto editorial independente que documenta esse poder. A linguagem dos quadrinhos é satírica; as evidências são sérias. Leia as fontes, questione nossas conclusões e envie correções.",
     "INSPECT THE SOURCE CODE ↗": "INSPECIONAR O CÓDIGO-FONTE ↗",
     "PHOTOGRAPHY & IMAGE CREDITS ↗": "CRÉDITOS DE FOTOGRAFIA E IMAGENS ↗",
     "AN INDEPENDENT PUBLIC-INTEREST ARCHIVE.": "UM ARQUIVO INDEPENDENTE DE INTERESSE PÚBLICO.",
@@ -683,7 +683,9 @@
     "Source and file record": "Fonte e registro do arquivo",
     "Editorial status:": "Situação editorial:",
     "Editorial distinction:": "Distinção editorial:",
-    "MEMORIAL / 1989–2011": "MEMORIAL / 1989–2011"
+    "MEMORIAL / 1989–2011": "MEMORIAL / 1989–2011",
+    "FROM THE": "QUE EMERGE DO",
+    "SEA.": "MAR."
   },
   "attributes": {
     ".main-nav": {
