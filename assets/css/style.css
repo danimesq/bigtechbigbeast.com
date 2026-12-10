@@ -94,3 +94,12 @@
 .neutralforce .dossier-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:760px){.neutralforce .dossier-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.neutralforce .dossier-grid{grid-template-columns:1fr}}
+
+/* Hidden profiles remain in the source archive but are not rendered in the public index. */
+.dossier-hidden[hidden]{display:none!important}
+/* Folder stamps identify each dossier without replacing its documentary portrait. */
+.folderstamp,.folderstamp-card{position:absolute;display:block;object-fit:contain;z-index:5;pointer-events:none;filter:none!important;mix-blend-mode:normal!important;opacity:.96}
+.folderstamp{width:30%;height:auto;right:-2%;top:-2%}
+.folderstamp-card{width:25%;height:auto;right:7px;top:7px}
+.portrait-stack .folderstamp{z-index:5}
+@media(max-width:520px){.folderstamp{width:28%}.folderstamp-card{width:24%}}
