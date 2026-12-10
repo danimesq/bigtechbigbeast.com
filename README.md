@@ -23,7 +23,9 @@ An independent public-interest archive documenting concentrated power, corporate
 
 ## Development
 
-No framework, bundler or build step is required. Open `index.html` in a browser or serve the repository root with any static HTTP server.
+No framework, bundler or build step is required. Serve the repository root over HTTP to test the site. The i18n module loads JSON catalogs with `fetch`, so opening `index.html` directly through `file://` will not load translations in browsers that block local-file requests.
+
+For a quick local preview, run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`.
 
 ### Download local assets
 
@@ -57,6 +59,8 @@ The site remains a static HTML/CSS/JavaScript project. Client-side language supp
 - `assets/i18n/dossiers/<slug>.json`: focused translation file for each of the 31 dossier pages.
 - `assets/i18n/pt-BR-editorial.json`: consolidated editorial translations, shared dossier headings, source-note translations and localized page metadata.
 - The language switch is available on the front page and every dossier page.
-- Add exact source-text translations under `text` in the shared or dossier catalog. Text nodes are translated without replacing surrounding HTML markup. Attribute, title and description translations can be added under `attributes`, `documentTitles` and `descriptions`.
+- Add exact source-text translations under `text` in the shared or dossier catalog. Text nodes are translated without replacing surrounding HTML markup. The consolidated editorial catalog also contains per-dossier text maps, localized document titles and meta descriptions. Accessible labels and descriptive attributes are translated when a matching catalog entry exists.
 
 English remains the source language and fallback. Official source and publication titles are generally kept in their original language so readers can identify and locate the cited documents. Untranslated source text remains visible in English rather than being silently replaced with guessed wording.
+
+This is client-side localization on shared URLs, not separate language routes. Search engines and social-preview crawlers may not expose the translated body text or localized metadata as reliably as server-rendered language versions; no `hreflang` alternates are published.
