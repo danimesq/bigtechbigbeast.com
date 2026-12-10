@@ -336,7 +336,7 @@
     "THE DOG-WHISTLE": "O “DOG WHISTLE”",
     "QUESTION": "QUESTÃO",
     "THE RUSSIAN": "O “AGENTE",
-    "ASSET” QUESTION": "RUSSO”",
+    "ASSET” QUESTION": "“AGENTE RUSSO”",
     "FROM THE HEART": "DO CORAÇÃO",
     "TO THE SUN": "AO SOL",
     "PLATFORM POWER": "PODER DE PLATAFORMA",
@@ -671,7 +671,19 @@
     "Statue photograph and provenance": "Fotografia da estátua e procedência",
     "Campaign coverage and image": "Reportagem sobre a campanha e imagem",
     "Public profile avatar:": "Avatar de perfil público:",
-    "Photo source and CC BY 2.0 license": "Fonte da fotografia e licença CC BY 2.0"
+    "Photo source and CC BY 2.0 license": "Fonte da fotografia e licença CC BY 2.0",
+    "THE “RUSSIAN": "A QUESTÃO DO",
+    "\"FROM THE HEART": "“DO CORAÇÃO",
+    "TO THE SUN\"": "AO SOL”",
+    "View the original 36-frame public-domain video excerpt": "Assistir ao trecho original de 36 quadros em domínio público",
+    ". The image is presented as documentary evidence of a public event, not as proof of motive.": ". A imagem é apresentada como evidência documental de um evento público, não como prova de motivação.",
+    "Important status:": "Situação importante:",
+    "Source and license": "Fonte e licença",
+    "Image source": "Fonte da imagem",
+    "Source and file record": "Fonte e registro do arquivo",
+    "Editorial status:": "Situação editorial:",
+    "Editorial distinction:": "Distinção editorial:",
+    "MEMORIAL / 1989–2011": "MEMORIAL / 1989–2011"
   },
   "attributes": {
     ".main-nav": {
