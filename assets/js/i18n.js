@@ -108,9 +108,10 @@
         }
       });
     }
-    document.title = catalog.documentTitles?.[originalTitle] || originalTitle;
+    const slug = location.pathname.split("/").pop().replace(/\\.html$/i, "");
+    document.title = catalog.documentTitleBySlug?.[slug] || catalog.documentTitles?.[originalTitle] || originalTitle;
     const description = document.querySelector('meta[name="description"]');
-    if (description) description.content = catalog.descriptions?.[originalDescription] || originalDescription;
+    if (description) description.content = catalog.descriptionBySlug?.[slug] || catalog.descriptions?.[originalDescription] || originalDescription;
   };
 
   const addLanguageControl = () => {
