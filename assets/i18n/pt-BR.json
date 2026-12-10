@@ -15,7 +15,7 @@
     "SPECIAL INVESTIGATION / ISSUE Nº 001": "INVESTIGAÇÃO ESPECIAL / EDIÇÃO Nº 001",
     "THEY BUILT": "ELAS CONSTRUÍRAM",
     "THE MACHINES.": "AS MÁQUINAS.",
-    "WHO HOLDS": "QUEM CONTROLA",
+    "WHO HOLDS": "QUEM",
     "THEM ACCOUNTABLE?": "AS RESPONSABILIZA?",
     "A growing public record of concentrated power, corporate conduct and the people making decisions that shape our digital lives.": "Um registro público em expansão sobre poder concentrado, conduta corporativa e as pessoas que tomam decisões capazes de moldar nossas vidas digitais.",
     "ENTER THE DOSSIERS": "EXPLORAR OS DOSSIÊS",
@@ -118,10 +118,46 @@
     "THE KERNEL CATALYST": "O CATALISADOR DO KERNEL",
     "THE UNIVERSAL DISTRIBUTION BUILDER": "O CRIADOR DA DISTRIBUIÇÃO UNIVERSAL",
     "THE LEAK PUBLISHER": "O EDITOR DOS VAZAMENTOS",
-    "THE SURVEILLANCE WHISTLEBLOWER": "O DENUNCIANTE DA VIGILÂNCIA"
+    "THE SURVEILLANCE WHISTLEBLOWER": "O DENUNCIANTE DA VIGILÂNCIA",
+    "PERSONAL DOSSIER": "DOSSIÊ PESSOAL",
+    "PUBLIC FIGURE": "FIGURA PÚBLICA",
+    "DOCUMENTS / SOURCES": "DOCUMENTOS / FONTES",
+    "DOCUMENTS / PRIMARY SOURCES": "DOCUMENTOS / FONTES PRIMÁRIAS",
+    "DOCUMENTS / SOURCES READ THE RECORD.": "DOCUMENTOS / FONTES. LEIA OS REGISTROS.",
+    "THE PERSON": "A PESSOA",
+    "THE PLATFORM": "A PLATAFORMA",
+    "THE LIMITS": "OS LIMITES",
+    "THE LEGACY": "O LEGADO",
+    "THE CONTRADICTION IN THE RECORD": "A CONTRADIÇÃO NOS REGISTROS",
+    "THE QUESTION": "A QUESTÃO",
+    "THE CASE": "O CASO",
+    "THE OPEN QUESTION": "A QUESTÃO EM ABERTO",
+    "THE GOVERNANCE": "A GOVERNANÇA",
+    "THE GOVERNANCE LIMIT": "OS LIMITES DA GOVERNANÇA",
+    "THE IDENTITY QUESTION": "A QUESTÃO DA IDENTIDADE",
+    "THE PUBLICATION QUESTION": "A QUESTÃO DA PUBLICAÇÃO",
+    "THE MONETARY BREAKTHROUGH": "A RUPTURA MONETÁRIA",
+    "THE OPEN NETWORK": "A REDE ABERTA",
+    "THE ACCESS CRISIS": "A CRISE DE ACESSO",
+    "COPYRIGHT JUDGMENTS": "DECISÕES SOBRE DIREITOS AUTORAIS",
+    "THE EDITORIAL DIVIDE": "A DIVISÃO EDITORIAL",
+    "THE HARD QUESTION": "A PERGUNTA DIFÍCIL",
+    "THE US CASE": "O CASO NOS ESTADOS UNIDOS",
+    "THE SUCCESSION": "A SUCESSÃO",
+    "THE BUILD": "A CONSTRUÇÃO",
+    "THE REMEDIES": "OS CAMINHOS",
+    "THE ARGUMENT": "O ARGUMENTO",
+    "THE CHINA MARKET": "O MERCADO CHINÊS",
+    "THE INDIRECT ROUTES": "AS ROTAS INDIRETAS",
+    "THE NEUTRALFORCE": "A FORÇA NEUTRA",
+    "THE SOFTWARE": "O SOFTWARE",
+    "THE MONETARY IDEA": "A IDEIA MONETÁRIA",
+    "THE PROJECT": "O PROJETO",
+    "THE INSTITUTION": "A INSTITUIÇÃO",
+    "THE MANIFESTO": "O MANIFESTO",
+    "THE NAME": "O NOME",
+    "THE IDENTITY": "A IDENTIDADE"
   },
-  "documentTitle": "BIG TECH, BIG BEAST. — Um arquivo de responsabilização",
-  "description": "Um arquivo independente de interesse público que investiga poder concentrado, conduta corporativa e as pessoas por trás das Big Techs.",
   "attributes": {
     ".main-nav": {
       "aria-label": "Navegação principal"
@@ -132,5 +168,11 @@
     ".skip-link": {
       "aria-label": "Pular para o conteúdo"
     }
+  },
+  "documentTitles": {
+    "BIG TECH, BIG BEAST. — An accountability archive": "BIG TECH, BIG BEAST. — Um arquivo de responsabilização"
+  },
+  "descriptions": {
+    "An independent public-interest archive investigating concentrated power, corporate conduct and the people behind Big Tech.": "Um arquivo independente de interesse público que investiga poder concentrado, conduta corporativa e as pessoas por trás das Big Techs."
   }
 }
