@@ -52,7 +52,8 @@
       if (!originalText.has(node)) originalText.set(node, node.nodeValue);
       const source = originalText.get(node);
       const key = source.trim();
-      const translated = catalog.text?.[key] || key;
+      const slug = location.pathname.split("/").pop().replace(/\\.html$/i, "");
+      const translated = catalog.dossiers?.[slug]?.[key] || catalog.text?.[key] || key;
       const leading = source.match(/^\\s*/)?.[0] || "";
       const trailing = source.match(/\\s*$/)?.[0] || "";
       node.nodeValue = leading + translated + trailing;
