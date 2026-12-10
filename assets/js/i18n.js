@@ -36,6 +36,33 @@
     return DEFAULT_LANGUAGE;
   };
 
+  const translateKey = key => {
+    const exact = catalog.text?.[key];
+    if (exact) return exact;
+    const prefixes = [
+      ["POWER INDEX /", "ÍNDICE DO PODER /"],
+      ["COUNTERFORCE /", "CONTRAFORÇA /"],
+      ["NEUTRALFORCE /", "FORÇA NEUTRA /"],
+      ["PERSONAL DOSSIER /", "DOSSIÊ PESSOAL /"],
+      ["DOSSIER /", "DOSSIÊ /"],
+      ["Photo:", "Foto:"],
+      ["Photograph:", "Fotografia:"],
+      ["Photograph source:", "Fonte da fotografia:"],
+      ["Photo source:", "Fonte da fotografia:"],
+      ["Source and license", "Fonte e licença"],
+      ["Source and file record", "Fonte e registro do arquivo"],
+      ["Public profile avatar:", "Avatar de perfil público:"],
+      ["Public GitHub avatar", "Avatar público do GitHub"],
+      ["Public GitHub profile avatar.", "Avatar público do perfil no GitHub."],
+      ["Photo source and CC BY 2.0 license", "Fonte da fotografia e licença CC BY 2.0"],
+      ["Campaign coverage and image", "Reportagem sobre a campanha e imagem"]
+    ];
+    for (const [source, translated] of prefixes) {
+      if (key.startsWith(source)) return translated + key.slice(source.length);
+    }
+    return key;
+  };
+
   // Translate complete text nodes without destroying surrounding markup.
   const translateTextNodes = root => {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
@@ -53,7 +80,7 @@
       if (!originalText.has(node)) originalText.set(node, node.nodeValue);
       const source = originalText.get(node);
       const key = source.trim();
-      const translated = catalog.text?.[key] || key;
+      const translated = translateKey(key);
       const leading = source.match(/^\s*/)?.[0] || "";
       const trailing = source.match(/\s*$/)?.[0] || "";
       node.nodeValue = leading + translated + trailing;
