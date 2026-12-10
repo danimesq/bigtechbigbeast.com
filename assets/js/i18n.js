@@ -127,6 +127,11 @@
         const response = await fetch(basePath + "assets/i18n/pt-BR.json", { cache: "no-cache" });
         if (!response.ok) throw new Error("HTTP " + response.status);
         catalog = await response.json();
+        const dossierResponse = await fetch(basePath + "assets/i18n/pt-BR-dossiers.json", { cache: "no-cache" });
+        if (dossierResponse.ok) {
+          const dossierCatalog = await dossierResponse.json();
+          catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog };
+        }
         // Load page-specific editorial translations after the shared interface catalog.
         const dossierMatch = location.pathname.match(/\\/dossiers\\/([^/]+)\\.html$/);
         if (dossierMatch) {
