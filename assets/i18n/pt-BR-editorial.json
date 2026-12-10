@@ -734,7 +734,23 @@
     "The former NSA contractor whose 2013 disclosures exposed the scale of global communications surveillance and forced a worldwide debate over privacy, intelligence powers and democratic oversight.": "Ex-contratado da NSA cujas revelações de 2013 expuseram a dimensão da vigilância global das comunicações e provocaram um debate mundial sobre privacidade, poderes de inteligência e controle democrático.",
     "Creator and lead maintainer of Redox OS, an independent Unix-like operating system written in Rust.": "Criador e principal mantenedor do Redox OS, um sistema operacional independente, semelhante ao Unix e escrito em Rust.",
     "Technology is not abstract. It is built, funded, governed and deployed by people and institutions. Their decisions affect workers, creators, users, public debate and access to knowledge.": "A tecnologia não é abstrata. Ela é construída, financiada, governada e implantada por pessoas e instituições. Suas decisões afetam trabalhadores, criadores, usuários, o debate público e o acesso ao conhecimento.",
-    "Big Tech, Big Beast is an independent editorial project documenting that power. The comic-book language is satire; the evidence is serious. Read the sources, challenge our conclusions and send corrections.": "Big Tech, Big Beast é um projeto editorial independente que documenta esse poder. A linguagem de história em quadrinhos é satírica; as evidências são levadas a sério. Leia as fontes, questione nossas conclusões e envie correções."
+    "Big Tech, Big Beast is an independent editorial project documenting that power. The comic-book language is satire; the evidence is serious. Read the sources, challenge our conclusions and send corrections.": "Big Tech, Big Beast é um projeto editorial independente que documenta esse poder. A linguagem de história em quadrinhos é satírica; as evidências são levadas a sério. Leia as fontes, questione nossas conclusões e envie correções.",
+    "POWER": "PODER",
+    "LEAVES": "DEIXA",
+    "A PAPER": "UM",
+    "TRAIL.": "RASTRO.",
+    "INSPECT THE SOURCE CODE": "INSPECIONE O CÓDIGO-FONTE",
+    "PHOTOGRAPHY & IMAGE CREDITS": "CRÉDITOS DE FOTOGRAFIA E IMAGENS",
+    "05 / SEMICONDUCTORS + AI": "05 / SEMICONDUTORES + IA",
+    "6 / ORACLE / CLOUD + DATABASES": "6 / ORACLE / NUVEM + BANCOS DE DADOS",
+    "7 / MICROSOFT / AZURE + AI": "7 / MICROSOFT / AZURE + IA",
+    "8 / ALPHABET / SEARCH + AI": "8 / ALPHABET / BUSCA + IA",
+    "9 / PALANTIR / DATA + GOVERNMENT": "9 / PALANTIR / DADOS + GOVERNO",
+    "10 / PALANTIR / CAPITAL + POLITICS": "10 / PALANTIR / CAPITAL + POLÍTICA",
+    "22 / JULIAN ASSANGE / WIKILEAKS": "22 / JULIAN ASSANGE / WIKILEAKS",
+    "NEUTRAL / UNDER REVIEW": "NEUTRO / EM ANÁLISE",
+    "THE POWER ISSUE": "A EDIÇÃO DO PODER",
+    "SPECIAL INVESTIGATION": "INVESTIGAÇÃO ESPECIAL"
   },
   "dossiers": {
     "aaron-swartz": {
