@@ -139,6 +139,11 @@
             if (dossierResponse3.ok) {
               const dossierCatalog3 = await dossierResponse3.json();
               catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog3 };
+              const dossierResponse4 = await fetch(basePath + "assets/i18n/pt-BR-dossiers-4.json", { cache: "no-cache" });
+              if (dossierResponse4.ok) {
+                const dossierCatalog4 = await dossierResponse4.json();
+                catalog.dossiers = { ...(catalog.dossiers || {}), ...dossierCatalog4 };
+              }
             }
           }
         }
