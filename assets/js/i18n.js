@@ -6,7 +6,7 @@
   const DEFAULT_LANGUAGE = "en-US";
   const basePath = location.pathname.includes("/dossiers/") ? "../" : "./";
   const originalText = new WeakMap();
-  const originalAttributes = new WeakMap();
+  const originalAttributes = new Map();
   const originalTitle = document.title;
   const descriptionElement = document.querySelector('meta[name="description"]');
   const originalDescription = descriptionElement?.content || "";
@@ -60,6 +60,13 @@
   };
 
   const translateAttributes = () => {
+    // Restore original attributes first, so switching back to English is complete.
+    for (const [element, saved] of originalAttributes.entries()) {
+      for (const [attribute, value] of Object.entries(saved)) {
+        if (value === null) element.removeAttribute(attribute);
+        else element.setAttribute(attribute, value);
+      }
+    }
     for (const [selector, attributes] of Object.entries(catalog.attributes || {})) {
       document.querySelectorAll(selector).forEach(element => {
         let saved = originalAttributes.get(element);
