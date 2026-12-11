@@ -19,6 +19,7 @@ The Elon Musk image shows a gesture that was publicly compared to a Nazi salute.
 
 - **Ilya Zhitomirskiy:** Zoarad / campuspartymexico, CC BY 2.0, via Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:Ilya_Zhitomirskiy.png).
 - **Paul Frazee:** public GitHub profile avatar. [Profile source](https://github.com/pfrazee).
+- **Paul Frazee, butterfly-wings photograph (2024):** image reproduced by Época NEGÓCIOS in its report on Frazee's viral Brazil moment. [Image and report](https://epocanegocios.globo.com/tecnologia/noticia/2024/09/quem-e-paul-frazee-conheca-o-desenvolvedor-da-bluesky-que-virou-celebridade-instantanea-no-brasil.ghtml). The exact remote image URL is preserved in `img/paul-butterfly.jpg.weborigin`.
 - **Jay Graber:** Makeworldpedia, CC BY-SA 4.0, via Wikimedia Commons. [File record](https://commons.wikimedia.org/wiki/File:Jay_Graber_2024_(cropped).jpg).
 - **Satoshi Nakamoto statue:** Fekist, CC BY-SA 4.0, photograph of the bronze-and-aluminium bust by Tamás Gilly and Réka Gergely at Graphisoft Park, Budapest. This is a public artwork representing the pseudonym, not an authenticated portrait. [File record](https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg).
 - **Beast from the Sea:** collective, Luther Bible (1534 edition), public domain. [File record](https://commons.wikimedia.org/wiki/File:Beast_from_the_sea,_Luther_Bible_(1534_edition).jpg).
